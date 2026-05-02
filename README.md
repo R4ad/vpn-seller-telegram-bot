@@ -323,40 +323,6 @@ This project was deployed with basic production hardening:
 
 ---
 
-## Screenshots
-
-> Add screenshots here after removing sensitive information.
-
-Recommended screenshots:
-
-```text
-docs/screenshots/main-menu.png
-docs/screenshots/user-services.png
-docs/screenshots/service-details.png
-docs/screenshots/admin-panel.png
-docs/screenshots/order-review.png
-docs/screenshots/admin-service-management.png
-```
-
-Example:
-
-```markdown
-![Main Menu](docs/screenshots/main-menu.png)
-```
-
-Before uploading screenshots, hide:
-
-- Bot token
-- User IDs
-- Admin IDs
-- Payment card info
-- Real subscription links
-- UUIDs
-- Server IP
-- x-ui panel URL
-
----
-
 ## Roadmap
 
 - [ ] Web-based admin dashboard
